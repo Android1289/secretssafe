@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secretssafe"
+version = "1.0.0"
+description = "Developer credential leakage preventer: CLI scanner, git hook and redacted dashboard"
+requires-python = ">=3.10"
+dependencies = ["fastapi>=0.110", "uvicorn>=0.27", "python-multipart>=0.0.9"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "httpx>=0.27"]
+
+[project.scripts]
+secretssafe = "secretssafe.cli:main"
+secretssafe-server = "secretssafe.server.manage:main"
+
+[tool.setuptools.packages.find]
+include = ["secretssafe*"]
+
+[tool.setuptools.package-data]
+secretssafe = ["web/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
