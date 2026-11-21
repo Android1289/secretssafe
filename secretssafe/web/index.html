@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SecretsSafe</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="login-view" class="login hidden">
+    <form id="login-form" class="login-card" autocomplete="on">
+      <div class="brand big"><span class="brand-mark">◆</span> SecretsSafe</div>
+      <p class="muted">Developer credential leakage preventer</p>
+      <label>Username <input name="username" required maxlength="64" autocomplete="username"></label>
+      <label>Password <input name="password" type="password" required maxlength="128" autocomplete="current-password"></label>
+      <button type="submit" class="primary">Sign in</button>
+      <p id="login-error" class="error" role="alert"></p>
+    </form>
+  </div>
+
+  <div id="app-view" class="shell hidden">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">◆</span> SecretsSafe</div>
+      <nav id="nav"></nav>
+      <div class="whoami">
+        <div id="who" class="mono"></div>
+        <button id="logout" class="ghost small">Sign out</button>
+      </div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <h1 id="page-title"></h1>
+        <div id="page-actions"></div>
+      </header>
+      <div id="flash" role="status"></div>
+      <section id="content"></section>
+    </main>
+  </div>
+
+  <dialog id="modal">
+    <form method="dialog" id="modal-form">
+      <h2 id="modal-title"></h2>
+      <div id="modal-body"></div>
+      <div class="row end">
+        <button value="cancel" class="ghost">Cancel</button>
+        <button value="ok" id="modal-ok" class="primary">Confirm</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="/static/app.js"></script>
+</body>
+</html>
