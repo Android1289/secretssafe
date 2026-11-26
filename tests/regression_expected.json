@@ -1,0 +1,111 @@
+{
+ "ruleset_version": "rules-2026.11.2",
+ "clean": {
+  "decision": "PASS",
+  "files_scanned": 5,
+  "findings": [
+   [
+    "SS011",
+    ".env.example",
+    2,
+    "1d295c0a54162d0a1154a016",
+    "high",
+    true
+   ],
+   [
+    "SS012",
+    "benign_values.py",
+    9,
+    "4076cf4c45f8d5f2ea9b37d6",
+    "high",
+    true
+   ],
+   [
+    "SS012",
+    "benign_values.py",
+    10,
+    "f35f9ace5cdea80fa9005af0",
+    "high",
+    true
+   ]
+  ]
+ },
+ "leaky": {
+  "decision": "BLOCK",
+  "files_scanned": 6,
+  "findings": [
+   [
+    "SS001",
+    "settings.py",
+    2,
+    "7b2a6afe1e63247b572118c9",
+    "critical",
+    false
+   ],
+   [
+    "SS002",
+    "settings.py",
+    3,
+    "fd60e4974dbe668e6e110afd",
+    "critical",
+    false
+   ],
+   [
+    "SS003",
+    ".env",
+    1,
+    "c4124264f9acbed5b5a92145",
+    "critical",
+    false
+   ],
+   [
+    "SS005",
+    "notes.txt",
+    1,
+    "efb966ad5206b5259f3739a4",
+    "high",
+    false
+   ],
+   [
+    "SS006",
+    ".env",
+    3,
+    "d653e94f3330fc701253d002",
+    "critical",
+    false
+   ],
+   [
+    "SS008",
+    "src/maps.js",
+    1,
+    "eb7ff3237ec65c3f4d18dd9b",
+    "high",
+    false
+   ],
+   [
+    "SS009",
+    "deploy/id_rsa",
+    1,
+    "55169bf5c3843a065d696dd3",
+    "critical",
+    false
+   ],
+   [
+    "SS011",
+    ".env",
+    2,
+    "396ddf2da9a06690cf629567",
+    "high",
+    false
+   ],
+   [
+    "SS012",
+    "settings.py",
+    4,
+    "396ddf2da9a06690cf629567",
+    "high",
+    false
+   ]
+  ]
+ }
+}
