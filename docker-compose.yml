@@ -1,0 +1,13 @@
+services:
+  secretssafe:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      SECRETSSAFE_DB: /app/data/secretssafe.db
+    volumes:
+      - secretssafe_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  secretssafe_data:
